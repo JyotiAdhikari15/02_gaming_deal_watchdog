@@ -1,0 +1,7 @@
+# Security
+.env
+
+# Python junk files
+__pycache__/
+.venv/
+venv/
